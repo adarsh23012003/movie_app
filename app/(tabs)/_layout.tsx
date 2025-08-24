@@ -24,8 +24,8 @@ const _Layout = () => {
           height: 50,
           position: "absolute",
           overflow: "hidden",
-          // borderWidth: 1,
-          // borderColor: "#0f0d23",
+          borderWidth: 1,
+          borderColor: "#ffffff20",
         },
       }}
     >
